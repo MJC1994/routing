@@ -1,0 +1,24 @@
+/!! Start of file
+/!! Content type:  index
+/!! Sequence:      0920
+/!! Generated:     05/11/2025
+/!! Exporter:      RJIS RjEhrNRG v0.1
+RJRG0920RGK.txt
+RJRG0920RGV.txt
+RJRG0920RGA.txt
+RJRG0920RGL.txt
+RJRG0920RGB.txt
+RJRG0920RGM.txt
+RJRG0920RGX.txt
+RJRG0920RGC.txt
+RJRG0920RGN.txt
+RJRG0920RGY.txt
+RJRG0920RGD.txt
+RJRG0920RGE.txt
+RJRG0920RGP.txt
+RJRG0920RGF.txt
+RJRG0920RGG.txt
+RJRG0920RGR.txt
+RJRG0920RGH.txt
+RJRG0920RGS.txt
+/!! End of file (18 records) (05/11/2025)
